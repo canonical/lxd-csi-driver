@@ -66,7 +66,7 @@ jobs:
           microceph-channel: tentacle/stable
 
       - name: Setup LXD
-        uses: canonical/setup-lxd@25c036d6aa7fd68c4d980887ad2c0fb122234cd0
+        uses: canonical/setup-lxd@3eac370ae0706c5cf49daef0f892c58a34c7da57
         with:
           bridges: "lxdbr0,${{ env.K8S_CLUSTER_NAME }}-br0"
           channel: latest/edge
