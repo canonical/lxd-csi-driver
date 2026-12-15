@@ -7,17 +7,17 @@ require (
 	github.com/container-storage-interface/spec v1.14.0
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/kubernetes-csi/external-snapshotter/client/v8 v8.7.0
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v0.37.3
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/mount-utils v0.37.3
+	k8s.io/mount-utils v0.37.4
 	k8s.io/utils v0.0.0-20260707023825-cf1189d6abe3
 )
 
