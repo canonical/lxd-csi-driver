@@ -59,14 +59,14 @@ jobs:
 
       - name: Setup MicroCeph
         if: ${{ matrix.storage_driver == 'cephfs' }}
-        uses: canonical/lxd/.github/actions/setup-microceph@d202c31e43f1ff5d9c947cd0bad3a755544cf32b
+        uses: canonical/lxd/.github/actions/setup-microceph@aab179711dbc4ab6c3ad58e5522067d603b4e21a
         with:
           # The Ceph client in the LXD snap cannot parse the keys that MicroCeph
           # latest/edge creates.
           microceph-channel: tentacle/stable
 
       - name: Setup LXD
-        uses: canonical/setup-lxd@3eac370ae0706c5cf49daef0f892c58a34c7da57
+        uses: canonical/setup-lxd@26bc8446fd35b5a48b491c62e01ac3ee570a9b7c
         with:
           bridges: "lxdbr0,${{ env.K8S_CLUSTER_NAME }}-br0"
           channel: latest/edge
